@@ -1,0 +1,2 @@
+-- Same as database/database.sql
+-- Use database/database.sql for setup.
